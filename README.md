@@ -1,7 +1,4 @@
 <div align="center">
-
-<!-- ================= YOUR PHOTO (Green Border) ================= -->
-
 <br/><br/>
 
 <!-- ================= SLOW TYPEWRITER ANIMATION ================= -->
