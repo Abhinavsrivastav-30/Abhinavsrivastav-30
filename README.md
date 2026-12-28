@@ -1,7 +1,6 @@
 <div align="center">
 
 <!-- ================= YOUR PHOTO (Green Border) ================= -->
-<img src="./me.jpg" width="160" height="160" style="border-radius: 50%; border: 3px solid #00FF7F; object-fit: cover;" alt="Abhinav Srivastav" />
 
 <br/><br/>
 
