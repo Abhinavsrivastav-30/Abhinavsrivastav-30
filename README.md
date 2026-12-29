@@ -10,6 +10,8 @@
 
 <!-- ================= SOCIAL BADGES (Green & Dark) ================= -->
 <p align="center">
+  <a href="https://abhinavsrivastav.free.nf"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=00FF7F" alt="Portfolio" /></a>
+
   <a href="https://www.linkedin.com/in/abhinav-srivastav-02745a433">
     <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00FF7F" />
   </a>
